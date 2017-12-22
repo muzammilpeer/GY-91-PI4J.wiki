@@ -12,6 +12,8 @@ sudo i2cdetect -y 1
 OR 
 
 sudo i2cdetect -y 0 
+![Uploading Screen Shot 2017-12-22 at 8.32.44 PM.png…]()
+
 
 Check the sensors addresses:
 And change if required.
