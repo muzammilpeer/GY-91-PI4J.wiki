@@ -12,7 +12,8 @@ sudo i2cdetect -y 1
 OR 
 
 sudo i2cdetect -y 0 
-![Uploading Screen Shot 2017-12-22 at 8.32.44 PM.png…]()
+
+<img width="693" alt="screen shot 2017-12-22 at 8 32 44 pm" src="https://user-images.githubusercontent.com/859865/34304518-f6403756-e75b-11e7-8572-58ed4c003ca9.png">
 
 
 Check the sensors addresses:
@@ -25,7 +26,7 @@ first move to jar directory 'project/out/artificts/sensors/' using cd.
 
 sudo java -jar sensors.jar 
 
-
+<img width="690" alt="screen shot 2017-12-22 at 8 33 00 pm" src="https://user-images.githubusercontent.com/859865/34304543-0c541562-e75c-11e7-8f3d-4bb7561dbcd5.png">
 
 
 
